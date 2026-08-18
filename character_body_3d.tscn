@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://gwfqjew6ahht"]
+
+[ext_resource type="Script" uid="uid://chi2um4kru6up" path="res://character_body_3d.gd" id="1_fb3t6"]
+[ext_resource type="PackedScene" uid="uid://kod0awm1ha4o" path="res://assets 3d/godot-4-3D-Characters-main/addons/gdquest_gobot/model/gobot.glb" id="1_iwpo4"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_fb3t6"]
+height = 1.9443359
+
+[node name="Player" type="CharacterBody3D" unique_id=1076073984]
+collision_layer = 3
+script = ExtResource("1_fb3t6")
+run_speed = 15.0
+flip_speed = 2.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=965673470]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9658214, 0)
+shape = SubResource("CapsuleShape3D_fb3t6")
+
+[node name="gobot" parent="." unique_id=2018932770 instance=ExtResource("1_iwpo4")]
+
+[node name="CameraPivot" type="Node3D" parent="." unique_id=1356171209]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.67095447, 0)
+
+[node name="SpringArm3D" type="SpringArm3D" parent="CameraPivot" unique_id=2049288538]
+collision_mask = 3
+spring_length = 5.0
+
+[node name="Camera3D" type="Camera3D" parent="CameraPivot/SpringArm3D" unique_id=1075138585]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.29777575, 2.726301)

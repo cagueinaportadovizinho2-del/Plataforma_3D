@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://r33dd86y85gd"
+path="res://.godot/imported/room_mesh.obj-3d65c99d6a31287e1d08f4bf70b75aef.mesh"
+
+[deps]
+
+files=["res://.godot/imported/room_mesh.obj-3d65c99d6a31287e1d08f4bf70b75aef.mesh"]
+
+source_file="res://assets 3d/godot-4-3D-Characters-main/addons/gdquest_model_viewer_3d/viewer/assets/meshes/room_mesh.obj"
+dest_files=["res://.godot/imported/room_mesh.obj-3d65c99d6a31287e1d08f4bf70b75aef.mesh", "res://.godot/imported/room_mesh.obj-3d65c99d6a31287e1d08f4bf70b75aef.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

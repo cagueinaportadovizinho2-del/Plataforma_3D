@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://cd5dtc2a8xanw"]
+
+[ext_resource type="PackedScene" uid="uid://kod0awm1ha4o" path="res://assets 3d/godot-4-3D-Characters-main/addons/gdquest_gobot/model/gobot.glb" id="1_konua"]
+
+[node name="gobot" unique_id=2018932770 instance=ExtResource("1_konua")]
+
+[node name="Skeleton3D" parent="Armature" parent_id_path=PackedInt32Array(1034858189) index="0" unique_id=374541639]
+bones/0/position = Vector3(0.09754701, 0.37534466, 0.11302481)
+bones/0/rotation = Quaternion(0.49955314, -2.7961736e-08, -2.7547824e-08, 0.86628324)
+bones/1/position = Vector3(-0.09754701, 0.37534466, 0.11302481)
+bones/1/rotation = Quaternion(0.49955314, -4.6678526e-08, -1.4109446e-08, 0.86628324)
+bones/2/rotation = Quaternion(1.5147315e-07, -4.371139e-08, 5.024297e-15, 1)
+bones/4/rotation = Quaternion(0.99946505, -1.777162e-05, -8.685111e-06, 0.032706175)
+bones/5/rotation = Quaternion(0.83005536, 6.3419105e-07, -2.8337266e-05, 0.55768114)
+bones/6/rotation = Quaternion(0.99946505, 1.7853337e-05, 8.625404e-06, 0.032706175)
+bones/7/rotation = Quaternion(0.83005536, -6.341396e-07, 2.8406104e-05, 0.55768114)
+bones/8/rotation = Quaternion(-0.32361197, -0.341578, -0.8174851, 0.33214134)
+bones/9/rotation = Quaternion(4.8279492e-08, 6.643163e-07, -0.7908295, 0.6120366)
+bones/10/rotation = Quaternion(-0.0500504, -0.38073123, -0.016148172, 0.9231891)
+bones/11/rotation = Quaternion(0.029819204, -0.019415213, -0.00047297627, 0.99936664)
+bones/12/rotation = Quaternion(0.055967543, 0.00068212673, 0.00614071, 0.9984135)
+bones/13/rotation = Quaternion(-0.04631277, 1.4568289e-07, -3.2195047e-05, 0.998927)
+bones/14/rotation = Quaternion(0.05596752, 0.00068213756, 0.006140715, 0.9984135)
+bones/15/rotation = Quaternion(-0.04631281, 1.4530148e-07, -3.2246684e-05, 0.998927)
+bones/16/rotation = Quaternion(-0.32361192, 0.341578, 0.8174852, 0.33214125)
+bones/17/rotation = Quaternion(-0.0061007747, -0.031331446, 0.7758777, 0.63007534)
+bones/18/rotation = Quaternion(-0.05005042, 0.38073123, 0.01614816, 0.9231891)
+bones/19/rotation = Quaternion(0.029819215, 0.01941522, 0.00047297592, 0.99936664)
+bones/20/rotation = Quaternion(0.05596751, -0.00068212877, -0.006140674, 0.9984135)
+bones/21/rotation = Quaternion(-0.046312787, -1.5271233e-07, 3.2201904e-05, 0.998927)
+bones/22/rotation = Quaternion(0.055967532, -0.0006821113, -0.0061407206, 0.9984135)
+bones/23/rotation = Quaternion(-0.046312768, -1.4657154e-07, 3.2219697e-05, 0.998927)
+bones/24/rotation = Quaternion(0.46789888, 3.863134e-08, -2.0452509e-08, 0.88378215)
